@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美亚ai辟谣榜_AI谣言核查_真假信息辨别</title>
+<meta name="description" content="美亚ai辟谣榜汇总人工智能领域常见谣言与误读，提供来源核查、证据拆解与可信度评级，帮助读者辨别AI资讯真假。">
+<meta name="keywords" content="美亚ai辟谣榜,AI谣言,人工智能辟谣,信息核查,AI资讯真假">
+<meta name="theme-color" content="#12343b">
+<link rel="canonical" href="https://example.com/meiya-ai-piyaobang/">
+<style>
+:root{
+  --brand:#0f6e6e;
+  --brand-deep:#12343b;
+  --brand-soft:#d9efec;
+  --accent:#e07a3f;
+  --accent-soft:#fbe6d7;
+  --ink:#1b2730;
+  --ink-2:#4a5b66;
+  --line:#dbe4e6;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --ok:#1a7f5a;
+  --warn:#b3541e;
+  --bad:#a8263b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,52,59,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.1vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;flex:none;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),#1f9d92 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+}
+.logo small{display:block;font-weight:500;font-size:.7rem;color:var(--ink-2);letter-spacing:.08em}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:#c9e8e4}
+.main-nav ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(224,122,63,.22),transparent 65%),
+    linear-gradient(160deg,var(--brand-deep),#10515a 55%,var(--brand));
+  color:#eaf6f4;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:60%;
+  background:radial-gradient(closest-side,rgba(217,239,236,.16),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;color:#9fdcd4;border:1px solid rgba(159,220,212,.45);
+  padding:.28rem .75rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 .9rem;letter-spacing:.01em}
+.hero h1 span{color:#ffcf9f}
+.hero p{max-width:56ch;color:#d3e9e6;margin:0 0 1.5rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.72rem 1.35rem;
+  font-weight:700;font-size:.94rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1206}
+.btn-primary:hover{background:#f0934f;transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,122,63,.35);text-decoration:none}
+.btn-ghost{border-color:rgba(234,246,244,.5);color:#eaf6f4}
+.btn-ghost:hover{background:rgba(234,246,244,.14);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(234,246,244,.22);border-radius:var(--radius);
+  padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{margin:.2rem 0 .8rem;font-size:1rem;color:#bfeee7;font-weight:700;letter-spacing:.06em}
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.stat{background:rgba(255,255,255,.08);border-radius:12px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.stat span{font-size:.78rem;color:#a9d6d0}
+
+/* ticker */
+.ticker{
+  background:#fff;border-bottom:1px solid var(--line);font-size:.86rem;color:var(--ink-2);
+}
+.ticker-inner{display:flex;gap:1rem;align-items:center;padding:.55rem 0;overflow:hidden}
+.ticker b{color:var(--brand);white-space:nowrap;font-size:.8rem;letter-spacing:.1em}
+.ticker-list{display:flex;gap:1.6rem;white-space:nowrap;animation:slide 26s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker:hover .ticker-list{animation-play-state:paused}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .tag{
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;line-height:1.3;color:var(--brand-deep)}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* filters + search */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow);
+  margin-bottom:1.4rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;font-size:.92rem;
+  background:#fbfdfd;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;padding:.6rem 1rem;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:#0c5858}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .9rem;font-size:.85rem;cursor:pointer;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+.result-note strong{color:var(--brand-deep)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,52,59,.14);border-color:#bfe0da}
+.card-media{position:relative;background:#e8f2f1;aspect-ratio:16/9;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;padding:.22rem .65rem;border-radius:999px;
+  font-size:.74rem;font-weight:800;letter-spacing:.04em;color:#fff;background:var(--brand);
+}
+.badge.false{background:var(--bad)}
+.badge.mis{background:var(--warn)}
+.badge.true{background:var(--ok)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.78rem;color:#6b7c85;margin-top:auto;padding-top:.4rem}
+.rating{font-weight:700;color:var(--warn)}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.3rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fbfdfd;
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:var(--accent-soft);border-color:#f0b489;color:#a44a10}
+.act.saved{background:var(--brand-soft);border-color:#9ed7d1;color:var(--brand-deep)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);
+}
+
+/* method */
+.method-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.method{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;overflow:hidden;
+}
+.method::before{
+  content:attr(data-step);position:absolute;right:.6rem;top:-.4rem;font-size:3.4rem;font-weight:900;
+  color:var(--brand-soft);line-height:1;
+}
+.method h3{margin:.1rem 0 .5rem;font-size:1.02rem;color:var(--brand-deep)}
+.method p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.split figcaption{font-size:.78rem;color:#6b7c85;padding:.6rem .9rem;border-top:1px solid var(--line)}
+.split ul{padding-left:1.1rem;margin:1rem 0 0}
+.split li{margin-bottom:.55rem;color:var(--ink-2)}
+.split li strong{color:var(--brand-deep)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fcfb}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.85rem;transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* subscribe */
+.cta{
+  background:linear-gradient(135deg,#12343b,#0f6e6e);
+  color:#eaf6f4;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff}
+.cta p{color:#c9e5e1;margin:0}
+.subscribe{display:flex;flex-direction:column;gap:.65rem}
+.subscribe input{
+  border:1px solid rgba(234,246,244,.35);background:rgba(255,255,255,.1);color:#fff;
+  border-radius:10px;padding:.7rem .9rem;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#a9d6d0}
+.subscribe input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.subscribe .btn{border:none}
+.form-msg{font-size:.85rem;color:#ffd2ad;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0d262c;color:#b9d3d0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#b9d3d0}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.88rem;max-width:36ch;color:#9dbcb8}
+.footer-bottom{
+  border-top:1px solid rgba(185,211,208,.18);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#87a5a2;
+}
+
+/* to top + toast */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(15,110,110,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);background:#12343b;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(10,28,32,.55);display:none;place-items:center;padding:1rem;z-index:80;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-card h3{margin:.1rem 0 .6rem;color:var(--brand-deep)}
+.modal-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-card .btn{width:100%;justify-content:center}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:560px}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(18,52,59,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  .ticker-list{animation-duration:34s}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="美亚ai辟谣榜首页">
+      <span class="logo-mark" aria-hidden="true">辟</span>
+      <span>美亚ai辟谣榜<small>AI 信息核查 · 真假辨别</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#board">辟谣榜</a></li>
+        <li><a href="#method">核查方法</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#subscribe">订阅提醒</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">美亚ai辟谣榜 · 第 42 期</span>
+        <h1>让每一条 AI 消息，<span>先经得起核查</span></h1>
+        <p>美亚ai辟谣榜专注人工智能领域的信息澄清：从“模型能力夸大”“数据来源误读”到“产品上线时间错传”，我们逐条追溯原始出处、比对公开证据、标注可信度等级，把模糊传言还原成可验证的事实。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#board">查看本期榜单</a>
+          <a class="btn btn-ghost" href="#method">了解核查方法</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="榜单数据概览">
+        <h2>本期核查概览</h2>
+        <div class="stat-row">
+          <div class="stat"><b>128</b><span>累计核查条目</span></div>
+          <div class="stat"><b>36</b><span>本期上榜传言</span></div>
+          <div class="stat"><b>71%</b><span>存在关键信息缺失</span></div>
+          <div class="stat"><b>24h</b><span>平均响应时长</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="最新核查动态">
+    <div class="wrap ticker-inner">
+      <b>最新动态</b>
+      <div class="ticker-list">
+        <span>某模型“理解力超越人类”说法缺乏基准测试依据</span>
+        <span>“AI 自动生成新闻”截图经比对为二次拼接</span>
+        <span>所谓“模型价格永久上调”为测试环境配置误读</span>
+        <span>训练数据涉隐私传闻：原始文档未出现指控内容</span>
+        <span>某模型“理解力超越人类”说法缺乏基准测试依据</span>
+        <span>“AI 自动生成新闻”截图经比对为二次拼接</span>
+        <span>所谓“模型价格永久上调”为测试环境配置误读</span>
+        <span>训练数据涉隐私传闻：原始文档未出现指控内容</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="board">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">本期榜单</span>
+        <h2>美亚ai辟谣榜：本期高热度 AI 传言核查</h2>
+        <p>以下条目均按照“传言原文—溯源结果—证据等级—应对建议”四段式整理。可用标签筛选或关键词搜索，快速定位你关心的内容。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box" role="search">
+          <input type="search" id="searchInput" placeholder="搜索传言关键词，如：模型、价格、隐私" aria-label="搜索辟谣条目">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="按类别筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="能力" aria-pressed="false">能力夸大</button>
+          <button class="chip" data-filter="价格" aria-pressed="false">价格政策</button>
+          <button class="chip" data-filter="隐私" aria-pressed="false">数据隐私</button>
+          <button class="chip" data-filter="产品" aria-pressed="false">产品传闻</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote">当前展示 <strong id="countNum">6</strong> 条核查结果。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="能力" data-keywords="模型 理解力 基准测试 能力">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=70" alt="技术人员在屏幕前比对人工智能模型测试报告">
+            <span class="badge mis">信息失真</span>
+          </div>
+          <div class="card-body">
+            <h3>“模型理解力已超越人类专家”传言核查</h3>
+            <p>传言把单一场景的演示结果扩展为整体能力结论。核查发现，相关评测仅覆盖封闭题库，样本量与评测口径均未公开，无法支撑“全面超越”的表述。</p>
+            <div class="meta"><span class="rating">可信度：低</span><span>来源：官方评测说明</span><span>12月2日</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="86">♥ 有用 <span class="n">86</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="价格" data-keywords="价格 上调 计费 模型">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=70" alt="桌面上的计费单据与数据报表，用于核对模型价格传闻">
+            <span class="badge false">已证伪</span>
+          </div>
+          <div class="card-body">
+            <h3>“模型调用价格永久上调”截图实为测试配置</h3>
+            <p>流传截图中的价格界面来自内部测试环境，不含生效日期与公告编号。官网公开价目页在同一周期并无变更记录，属于配置信息被误当作正式政策。</p>
+            <div class="meta"><span class="rating">可信度：极低</span><span>来源：公开价目页</span><span>12月1日</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="64">♥ 有用 <span class="n">64</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="隐私" data-keywords="隐私 训练数据 授权 数据">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=70" alt="屏幕上抽象的数据流与锁形图标，示意训练数据隐私核查">
+            <span class="badge mis">部分不实</span>
+          </div>
+          <div class="card-body">
+            <h3>训练数据涉隐私指控：原始文档未见相关表述</h3>
+            <p>逐页比对所谓“泄露文件”后确认，其中若干段落系后期添加，字体与页码排布存在差异，无法作为独立证据使用。相关数据来源说明已由发布方公开。</p>
+            <div class="meta"><span class="rating">可信度：低</span><span>来源：原始文档比对</span><span>11月30日</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="97">♥ 有用 <span class="n">97</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="产品" data-keywords="产品 上线 版本 发布">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="电路板与开发设备特写，对应人工智能产品上线时间核查">
+            <span class="badge false">已证伪</span>
+          </div>
+          <div class="card-body">
+            <h3>“新版模型下周一全量上线”为旧公告错位转发</h3>
+            <p>该说法源自上一季度的一份灰度通知，通知中明确限定为小范围测试。发布方更新公告后，正式节奏以季度发布计划为准，不存在“下周一全量”的安排。</p>
+            <div class="meta"><span class="rating">可信度：极低</span><span>来源：发布公告时间线</span><span>11月28日</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="58">♥ 有用 <span class="n">58</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="能力" data-keywords="能力 自动生成 截图 新闻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="报纸与笔记本电脑并置，用于说明自动生成内容传言的核查">
+            <span class="badge mis">信息失真</span>
+          </div>
+          <div class="card-body">
+            <h3>“AI 一键生成整版新闻”截图经比对为二次拼接</h3>
+            <p>图像元数据与版面排版显示，截图由两次不同来源的内容拼接而成，标题区与正文区字号不一致。核查后未发现与截图对应的完整发布页面。</p>
+            <div class="meta"><span class="rating">可信度：低</span><span>来源：图像取证比对</span><span>11月26日</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="73">♥ 有用 <span class="n">73</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="产品" data-keywords="产品 功能 免费 开放">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="用户在笔记本上查看工具界面，对应产品功能开放传闻核查">
+            <span class="badge true">属实</span>
+          </div>
+          <div class="card-body">
+            <h3>“基础翻译功能面向公众免费开放”确有公开依据</h3>
+            <p>经核对，该功能在公开说明页中已列出免费额度与使用限制。值得注意的是，免费范围仅覆盖基础语种与每日用量，超出部分仍按标准计费，传言省略了限制条件。</p>
+            <div class="meta"><span class="rating">可信度：中高</span><span>来源：公开功能说明</span><span>11月24日</span></div>
+            <div class="card-actions">
+              <button class="act like" data-base="112">♥ 有用 <span class="n">112</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="method" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">核查方法</span>
+        <h2>美亚ai辟谣榜如何判定一条传言的等级</h2>
+        <p>我们不做情绪化判断，只对可验证的部分给出结论。每条谣言进入美亚ai辟谣榜前，都要经过以下四步：</p>
+      </div>
+      <div class="method-grid">
+        <div class="method" data-step="1">
+          <h3>定位原始出处</h3>
+          <p>优先寻找公告、白皮书、技术文档与官方账期说明，确认传言是否有可回溯的第一手来源。仅有转述、无原始链接的内容一律标注“来源不明”。</p>
+        </div>
+        <div class="method" data-step="2">
+          <h3>比对时间与口径</h3>
+          <p>核对信息发布时间与当前政策是否一致，是否把测试环境、历史版本或局部范围当成全局结论，避免“旧闻新炒”以讹传讹。</p>
+        </div>
+        <div class="method" data-step="3">
+          <h3>交叉验证证据</h3>
+          <p>对截图、录音、聊天记录等材料进行元数据与排版一致性检查，并寻找第二、第三独立来源，防止单点证据被过度解读。</p>
+        </div>
+        <div class="method" data-step="4">
+          <h3>输出等级与建议</h3>
+          <p>最终按“属实、中高、低、极低”四档给出可信度，并附带读者可执行的自查建议，例如应查询哪个页面、关注哪项公示指标。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="tag">深度解析</span>
+            <h2>为什么 AI 领域的传言总是“传得比真相快”</h2>
+          </div>
+          <p>AI 相关消息天然带有技术门槛：多数读者难以在短时间内判断某个指标的意义，于是“模型能力”“数据来源”“价格政策”三类话题最容易被压缩成一句耸动结论。这正是美亚ai辟谣榜持续跟踪这三类内容的原因。</p>
+          <ul>
+            <li><strong>指标被脱离语境：</strong>单一任务上的高分被描述为通用能力突破，忽略了评测集、样本量与任务边界。</li>
+            <li><strong>截图替代了公告：</strong>界面截图易于复制、缺少上下文，往往比正式公告传播得更广。</li>
+            <li><strong>时间线被抹平：</strong>旧版本通知、测试环境信息与正式政策混用，造成“已经确定”的错觉。</li>
+            <li><strong>读者缺少自查路径：</strong>很多传言只要对照公开价目页或发布公告即可澄清，但很少有人知道去哪里查。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="团队围坐讨论数据核查流程，对应AI谣言核实场景">
+          <figcaption>核查现场：编辑团队对同一传言分别整理来源、时间线与反证材料，再交叉确认。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见疑问</span>
+        <h2>关于美亚ai辟谣榜的六个高频问题</h2>
+        <p>如果你刚接触这份榜单，先看这里可以少走弯路。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">美亚ai辟谣榜的条目是自动生成的吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>榜单条目由编辑团队人工核查后发布，检索与归类环节会借助工具提升效率，但可信度等级与结论均由人工确认，不接受未经溯源的投稿结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一传言会有“部分不实”的中间等级？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为很多传言由真实信息与夸大描述拼接而成。比如某功能确实免费开放，但每日额度有限。我们保留中间等级，是为了提醒读者“事实骨架存在，附加条件被删掉”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我发现可疑内容，可以提交给榜单吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。点击页面底部的“提交线索”入口，填写原始链接与截图即可。建议保留可访问的原始页面，便于核查人员比对时间与上下文。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规更新节奏为每周一期，遇到集中传播的突发传言会临时加更。订阅提醒后，新一期发布时你会收到一次简短通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">被标注“低可信度”是否等同于完全虚假？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不等同。低可信度表示现有证据不足以支撑结论，或关键信息缺失。它提醒读者暂缓转发与决策，等待更完整的来源，而不是宣告内容必然是编造。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">引用榜单内容需要注意什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎引用，建议同时保留核查日期与证据来源说明，避免只截取等级标签。若相关内容在核查后出现新证据，我们会在同一条目下追加更新说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">订阅提醒</span>
+          <h2>每条新传言核查完成，第一时间告诉你</h2>
+          <p>填写邮箱即可订阅美亚ai辟谣榜更新：包括本期新增条目、等级变更与证据补充说明。我们不发送营销内容，也不将邮箱用于其他用途。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label for="emailInput" class="visually-hidden" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="请输入常用邮箱" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <span class="form-msg" id="formMsg" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>美亚ai辟谣榜</h4>
+        <p>以公开证据为准绳，持续核查人工智能领域传言与误读，让读者在转发之前多一次判断。</p>
+      </div>
+      <div>
+        <h4>榜单</h4>
+        <ul>
+          <li><a href="#board">本期核查条目</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#method">核查方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#" id="submitLink">提交线索</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#subscribe">订阅提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@meiya-piyaobang.example">hello@meiya-piyaobang.example</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美亚ai辟谣榜 · 内容仅作信息核查参考</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提交线索</h3>
+    <p id="modalText">请将传言原文、原始链接与截图发送至 hello@meiya-piyaobang.example，编辑团队会在 24 小时内确认是否纳入下一期核查。</p>
+    <button class="btn btn-primary" type="button" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "美亚ai辟谣榜",
+  "alternateName": "AI 谣言核查与真假信息辨别",
+  "url": "https://example.com/meiya-ai-piyaobang/",
+  "description": "美亚ai辟谣榜汇总人工智能领域常见谣言与误读，提供来源核查、证据拆解与可信度评级。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "美亚ai辟谣榜编辑部"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/meiya-ai-piyaobang/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 卡片筛选与搜索 ---- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var countNum = document.getElementById('countNum');
+  var grid = document.getElementById('cardGrid');
+  var activeFilter = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kws = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okKw = !kw || kws.toLowerCase().indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countNum.textContent = visible;
+    if(emptyEl){ emptyEl.remove(); emptyEl = null; }
+    if(visible === 0){
+      emptyEl = document.createElement('div');
+      emptyEl.className = 'empty';
+      emptyEl.innerHTML = '没有找到匹配的核查条目。<br>可以换个关键词，或点击“全部”查看本期完整榜单。';
+      grid.appendChild(emptyEl);
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---- 点赞 / 收藏 / 复制 ---- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var n = likeBtn.querySelector('.n');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      n.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已标记为有用' : '已取消标记');
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var url = location.href.split('#')[0] + '#board';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* ---- FAQ 折叠 ---- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- 订阅表单 ---- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (emailInput.value || '').trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(v)){
+      formMsg.textContent = '请输入格式正确的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.textContent = '订阅成功，本期榜单更新时会发送提醒。';
+    emailInput.value = '';
+    showToast('订阅成功');
+  });
+
+  /* ---- 提交线索弹窗 ---- */
+  var modal = document.getElementById('modal');
+  var submitLink = document.getElementById('submitLink');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(submitLink) submitLink.focus();
+  }
+  if(submitLink){
+    submitLink.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航高亮 ---- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], .hero[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = '#' + entry.target.id;
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === id){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
