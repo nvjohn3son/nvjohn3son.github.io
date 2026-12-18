@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>综合产品_免费综合产品_综合免费产品</title>
+<meta name="description" content="免费综合产品平台精选多品类综合产品，提供综合产品免费试用、多场景方案与实测解析，助力个人与团队高效选型。">
+<meta name="keywords" content="综合产品,免费综合产品,综合产品免费,综合产品推荐,综合产品平台">
+<link rel="canonical" href="https://www.zonghechanpin.example/">
+<meta property="og:title" content="综合产品_免费综合产品_综合免费产品">
+<meta property="og:description" content="免费综合产品平台精选多品类综合产品，提供综合产品免费试用、多场景方案与实测解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "综合产品",
+  "url": "https://www.zonghechanpin.example/",
+  "description": "免费综合产品平台，聚合多品类综合产品与免费试用方案。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zonghechanpin.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "综合产品",
+  "url": "https://www.zonghechanpin.example/",
+  "logo": "https://www.zonghechanpin.example/logo.png",
+  "sameAs": ["https://www.zonghechanpin.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f7a;
+  --brand-2:#2e8b9e;
+  --brand-soft:#e6f2f5;
+  --ink:#1b2733;
+  --ink-2:#43536b;
+  --line:#d8e2e8;
+  --bg:#f5f9fb;
+  --card:#ffffff;
+  --accent:#e07a3f;
+  --ok:#2f8f5b;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(27,60,80,.08);
+  --shadow-lg:0 16px 40px rgba(27,60,80,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,#12455a,#1f5f7a 45%,#2e8b9e);color:#eaf6fa}
+.topbar .wrap{display:flex;align-items:center;gap:1rem;justify-content:space-between;min-height:46px;padding:.25rem 0;font-size:.85rem;flex-wrap:wrap}
+.topbar .pill{background:rgba(255,255,255,.14);padding:.12rem .6rem;border-radius:99px}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;font-size:1.2rem;line-height:1;color:var(--brand);cursor:pointer;
+}
+.burger:hover{background:var(--brand-soft)}
+.cta-btn{
+  display:inline-block;background:linear-gradient(120deg,var(--accent),#c75f26);
+  color:#fff;padding:.55rem 1.1rem;border-radius:99px;font-weight:600;font-size:.92rem;
+  border:none;cursor:pointer;transition:transform .18s,box-shadow .18s;
+}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(224,122,63,.3);text-decoration:none;color:#fff}
+.cta-btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.cta-btn.ghost:hover{background:var(--brand-soft);color:var(--brand);box-shadow:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,#cfeaf2 0%,transparent 60%),
+             linear-gradient(180deg,#ffffff,#eef7fa);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand-2);border-bottom:6px solid #bfe3ec}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.badge{
+  position:absolute;bg:#fff;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+}
+.badge b{display:block;color:var(--brand);font-size:.95rem}
+.badge.b1{left:-14px;bottom:22px}
+.badge.b2{right:-12px;top:26px}
+
+/* section 通用 */
+section{padding:3.6rem 0}
+section h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem}
+section .sub{color:var(--ink-2);margin:0 0 1.8rem;max-width:52em}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 筛选 + 搜索 */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.3rem;border:1px solid var(--line);border-radius:99px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(46,139,158,.18)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:99px;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.86rem;color:var(--ink-2);margin:.2rem 0 1rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcdfe8}
+.card .thumb{position:relative;aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.05)}
+.chip{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.75rem;padding:.15rem .6rem;border-radius:99px;font-weight:600;border:1px solid #cfe6ec;
+}
+.chip.free{color:#fff;background:var(--ok);border-color:var(--ok)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.meta{display:flex;gap:.8rem;font-size:.78rem;color:#6a7c91;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.32rem .75rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.mini-btn.liked{border-color:#e78ba0;color:#c94066;background:#fdeef2}
+.mini-btn.saved{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.empty-note{display:none;padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* 方案 / 特性 */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:box-shadow .2s,transform .2s}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,#dff0f5,#bfe3ec);color:var(--brand);margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;margin:0 0 .4rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 分屏内容 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow)}
+.split ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.4rem}
+
+/* 数据带 */
+.band{
+  background:linear-gradient(120deg,#12455a,#1f5f7a 55%,#2e8b9e);
+  color:#e9f6fa;border-radius:18px;padding:2.2rem 1.6rem;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;text-align:center;
+}
+.band b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:#ffd9bf}
+.band span{font-size:.88rem;opacity:.9}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid #cfe6ec}
+.timeline li{position:relative;padding:0 0 1.4rem 1.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.45rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px #cfe6ec;
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.timeline h3{font-size:1rem;margin:.15rem 0 .3rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button:hover{background:var(--brand-soft)}
+.faq-item .sign{color:var(--brand-2);font-weight:700;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-item .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .ans{max-height:400px;padding-bottom:1rem}
+.faq-item .ans p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* CTA 区域 + 表单 */
+.cta-panel{
+  background:#fff;border:1px solid var(--line);border-radius:20px;padding:2.2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-panel h2{margin-top:0}
+form.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+form.subscribe input{
+  flex:1 1 180px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:12px;font-size:.95rem;background:#fbfdfe;
+}
+form.subscribe input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,139,158,.18)}
+.form-msg{font-size:.86rem;color:var(--ok);margin:.6rem 0 0;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#12313f;color:#b9d3dd;padding:2.8rem 0 1.4rem;margin-top:1rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer.site a{color:#9cc9d6}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.35rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12313f;color:#fff;padding:.6rem 1.1rem;border-radius:99px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:110;box-shadow:var(--shadow-lg);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.8rem}
+  .split{grid-template-columns:1fr}
+  .cta-panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .burger{display:block}
+  .nav{flex-wrap:wrap;padding:.6rem 0}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-top:1px solid var(--line);padding:.4rem 0 .8rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .nav-cta{display:none}
+  .badge.b1{left:6px;bottom:10px}
+  .badge.b2{right:6px;top:10px}
+  section{padding:2.6rem 0}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="pill">综合产品 · 免费综合产品库</span>
+    <span>更新时间：2026年12月3日 · 已收录 860+ 款综合产品</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="综合产品 首页">综合<span>产品</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">产品库</a></li>
+        <li><a href="#value">核心价值</a></li>
+        <li><a href="#free">免费方案</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta"><a class="cta-btn" href="#free">免费领取</a></div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">综合产品平台：让<em>免费综合产品</em>真正落地可用</h1>
+        <p class="lead">我们聚合办公协同、内容管理、数据工具、智能硬件与行业方案等多品类综合产品，为个人用户与中小团队提供可试用、可比对、可复用的免费综合产品组合。所有综合产品均经实测上架，参数、适用场景与成本结构清晰公开，帮助你在有限预算内完成高效选型。</p>
+        <div class="hero-actions">
+          <a class="cta-btn" href="#library">浏览综合产品库</a>
+          <a class="cta-btn ghost" href="#free">查看免费方案</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>860+</b><span>在架综合产品</span></div>
+          <div class="stat"><b>210+</b><span>可免费综合产品</span></div>
+          <div class="stat"><b>98%</b><span>实测通过率</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://picsum.photos/seed/zonghechanpin-hero/900/620" alt="综合产品平台界面展示，多品类综合产品卡片与免费方案并列呈现" width="900" height="620" loading="eager">
+        <div class="badge b1"><b>免费试用</b>综合产品零门槛体验</div>
+        <div class="badge b2"><b>横向比对</b>参数与成本一目了然</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="libTitle">综合产品库：按场景挑选你的那款</h2>
+          <p class="sub">以下综合产品覆盖协同办公、数据分析、内容生产与智能设备四大方向，支持关键词搜索与标签筛选，帮助快速锁定符合需求的综合产品。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索综合产品</label>
+          <input id="searchInput" type="search" placeholder="搜索综合产品名称、场景或关键词…" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="综合产品标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="办公">办公协同</button>
+          <button class="tag" data-tag="数据">数据分析</button>
+          <button class="tag" data-tag="内容">内容生产</button>
+          <button class="tag" data-tag="硬件">智能硬件</button>
+        </div>
+      </div>
+      <p class="hint" id="filterHint">当前显示 8 款综合产品，其中 5 款提供免费综合产品版本。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="办公" data-name="协同工单台 企业版">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-office1/640/400" alt="协同工单台综合产品界面展示，任务看板与审批流程排列清晰" width="640" height="400" loading="lazy">
+            <span class="chip free">免费版可用</span>
+          </div>
+          <div class="card-body">
+            <h3>协同工单台 企业版</h3>
+            <p>面向 10 人以内团队的轻量综合产品，集成任务看板、审批流与工时统计，免费版开放全部看板视图。</p>
+            <div class="meta"><span>办公协同</span><span>上手 1 天</span><span>¥0 起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 协同工单台">👍 赞 <b>128</b></button>
+              <button class="mini-btn save" aria-label="收藏 协同工单台">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数据" data-name="洞察 BI 轻量版">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-data1/640/400" alt="洞察BI轻量版综合产品仪表盘截图，柱状图与折线图对比呈现" width="640" height="400" loading="lazy">
+            <span class="chip free">免费版可用</span>
+          </div>
+          <div class="card-body">
+            <h3>洞察 BI 轻量版</h3>
+            <p>零代码拖拽建表的综合分析产品，支持 CSV 导入与自动图表推荐，适合日常经营数据的快速复盘。</p>
+            <div class="meta"><span>数据分析</span><span>上手 2 小时</span><span>¥0 起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 洞察BI轻量版">👍 赞 <b>96</b></button>
+              <button class="mini-btn save" aria-label="收藏 洞察BI轻量版">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="内容" data-name="文案工坊 综合创作台">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-content1/640/400" alt="文案工坊综合产品工作界面，左侧大纲右侧多版本文案并行编辑" width="640" height="400" loading="lazy">
+            <span class="chip free">免费版可用</span>
+          </div>
+          <div class="card-body">
+            <h3>文案工坊 综合创作台</h3>
+            <p>把选题、大纲、初稿与校对串成一条线的综合产品，免费版每月提供 60 次长文本生成额度。</p>
+            <div class="meta"><span>内容生产</span><span>上手 30 分钟</span><span>¥0 起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 文案工坊">👍 赞 <b>173</b></button>
+              <button class="mini-btn save" aria-label="收藏 文案工坊">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="硬件" data-name="轻记录智能扫描笔">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-hw1/640/400" alt="轻记录智能扫描笔综合产品实拍，笔身与配套文档同步界面并列" width="640" height="400" loading="lazy">
+            <span class="chip">限时试租</span>
+          </div>
+          <div class="card-body">
+            <h3>轻记录智能扫描笔</h3>
+            <p>纸张文字实时识别并同步到文档库的硬件综合产品，适合会议记录与合同摘录场景，支持试用租借。</p>
+            <div class="meta"><span>智能硬件</span><span>续航 9 小时</span><span>¥399 起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 轻记录智能扫描笔">👍 赞 <b>74</b></button>
+              <button class="mini-btn save" aria-label="收藏 轻记录智能扫描笔">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="办公" data-name="会议纪要助手">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-office2/640/400" alt="会议纪要助手综合产品转录列表界面，发言人与时间轴对齐展示" width="640" height="400" loading="lazy">
+            <span class="chip free">免费版可用</span>
+          </div>
+          <div class="card-body">
+            <h3>会议纪要助手</h3>
+            <p>自动生成待办与责任人的会议综合产品，免费综合产品版本每月可转写 8 小时录音。</p>
+            <div class="meta"><span>办公协同</span><span>上手即用</span><span>¥0 起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 会议纪要助手">👍 赞 <b>141</b></button>
+              <button class="mini-btn save" aria-label="收藏 会议纪要助手">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="数据" data-name="质检数据看板">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-data2/640/400" alt="质检数据看板综合产品大屏视图，良品率趋势与异常告警区块分明" width="640" height="400" loading="lazy">
+            <span class="chip">团队版</span>
+          </div>
+          <div class="card-body">
+            <h3>质检数据看板</h3>
+            <p>面向制造现场的分析综合产品，支持批次追溯与异常告警推送，可对接常见产线设备数据源。</p>
+            <div class="meta"><span>数据分析</span><span>部署 3 天</span><span>¥880/月起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 质检数据看板">👍 赞 <b>58</b></button>
+              <button class="mini-btn save" aria-label="收藏 质检数据看板">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="内容" data-name="素材云图库">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-content2/640/400" alt="素材云图库综合产品缩略图瀑布流，标签与授权状态标注清晰" width="640" height="400" loading="lazy">
+            <span class="chip free">免费版可用</span>
+          </div>
+          <div class="card-body">
+            <h3>素材云图库</h3>
+            <p>可商用的图片与版式集合综合产品，免费综合产品额度每周开放 30 张高清下载，适合自媒体日常产出。</p>
+            <div class="meta"><span>内容生产</span><span>授权透明</span><span>¥0 起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 素材云图库">👍 赞 <b>205</b></button>
+              <button class="mini-btn save" aria-label="收藏 素材云图库">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="硬件" data-name="桌面环境传感盒">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zc-hw2/640/400" alt="桌面环境传感盒综合产品近景，温湿度与二氧化碳读数显示在机身屏幕" width="640" height="400" loading="lazy">
+            <span class="chip">现货</span>
+          </div>
+          <div class="card-body">
+            <h3>桌面环境传感盒</h3>
+            <p>持续监测温湿度、噪声与二氧化碳的硬件综合产品，数据直连看板，为办公空间舒适度提供依据。</p>
+            <div class="meta"><span>智能硬件</span><span>采样 1 分钟</span><span>¥259 起</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="0" aria-label="点赞 桌面环境传感盒">👍 赞 <b>63</b></button>
+              <button class="mini-btn save" aria-label="收藏 桌面环境传感盒">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的综合产品，换个关键词或清空标签再试试。</p>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="valTitle">
+    <div class="wrap">
+      <h2 id="valTitle">为什么选择我们的综合产品平台</h2>
+      <p class="sub">平台以“可验证、可比对、可持续”为原则组织中台综合产品，从选型到上线全程不设信息黑箱。</p>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>跨品类统一口径</h3>
+          <p>把办公、数据、内容与硬件四类综合产品放在同一套参数体系下描述，减少反复沟通与对比成本，避免被营销词汇误导。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧪</div>
+          <h3>上架前实测留痕</h3>
+          <p>每款综合产品都经过真实场景压力测试，测试记录、耗时与边界条件随详情页公开，让你在采购前就了解真实表现。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎁</div>
+          <h3>免费综合产品门槛低</h3>
+          <p>免费综合产品版本不隐藏核心功能，仅对额度与协作人数做上限约定，个人与小团队可长期使用后再决定是否升级。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>组合替换更灵活</h3>
+          <p>平台支持综合产品组合清单导出与替代推荐，一款工具不再适配时，可在同价位区间找到功能相近的候选方案。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔐</div>
+          <h3>数据归属清晰</h3>
+          <p>明确标注本地存储、云端存储与第三方转发边界，免费综合产品同样提供数据导出能力，避免迁移时被绑定。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>中文支持与响应</h3>
+          <p>工作日 9 时至 21 时提供中文支持通道，常见配置问题平均 12 分钟内给出可执行答复，并沉淀为自助知识条目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="splitTitle">
+    <div class="wrap split">
+      <div>
+        <h2 id="splitTitle">从选型到上线，一套综合产品流程走完</h2>
+        <p>很多团队并不缺工具，而是缺少把工具串起来的路径。我们的综合产品顾问会先梳理你的实际流程节点，再从综合产品库中匹配 2 至 3 款候选，并给出免费综合产品版本能否覆盖初期需求的具体判断。</p>
+        <ul>
+          <li><strong>需求盘点：</strong>以现有表单、邮件与表格为线索，找出真正高频的重复动作。</li>
+          <li><strong>候选比对：</strong>按功能覆盖、学习成本与月度预算三项加权打分。</li>
+          <li><strong>小范围试用：</strong>先用免费综合产品版本跑通一条完整链路，再决定扩容。</li>
+          <li><strong>迁移与复盘：</strong>提供数据导出与字段映射清单，降低切换摩擦。</li>
+        </ul>
+      </div>
+      <img src="https://picsum.photos/seed/zc-split/820/560" alt="团队围绕综合产品选型清单讨论，白板上贴有候选方案比对便签" width="820" height="560" loading="lazy">
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <h2 id="bandTitle" style="position:absolute;left:-9999px">综合产品平台运行数据</h2>
+      <div class="band">
+        <div><b>860+</b><span>在架综合产品总数</span></div>
+        <div><b>210+</b><span>免费综合产品可体验</span></div>
+        <div><b>4.7 / 5</b><span>用户综合评分均值</span></div>
+        <div><b>12 分钟</b><span>支持通道平均响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="free" aria-labelledby="freeTitle">
+    <div class="wrap">
+      <h2 id="freeTitle">免费综合产品方案与领取方式</h2>
+      <p class="sub">三档方案覆盖个人尝鲜、小团队协作与跨部门试点，免费综合产品版本即为方案起点，随时可升级不丢数据。</p>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>个人试用版</h3>
+            <p>适合单人或自由职业者体验综合产品，含 2 个常用模块与每月固定额度，可直接用于日常记录和简单统计。</p>
+            <div class="meta"><span>¥0</span><span>1 席位</span><span>永久免费</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>小团队协作版</h3>
+            <p>开放 10 个席位与协作审批流，免费综合产品额度每日刷新，附加看板共享与基础权限分组能力。</p>
+            <div class="meta"><span>¥0 起</span><span>10 席位</span><span>30 天试用</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>跨部门试点版</h3>
+            <p>为综合产品试点项目提供专属顾问与迁移协助，含数据导入模板、培训资料与季度复盘建议书。</p>
+            <div class="meta"><span>¥880/月起</span><span>不限席位</span><span>含顾问支持</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="cta-panel" style="margin-top:2rem">
+        <div>
+          <h2>领取免费综合产品体验包</h2>
+          <p>留下常用邮箱，我们会发送免费综合产品体验清单、上手指南与最新更新说明，方便你按步骤完成首次配置。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+            <input id="email" type="email" placeholder="请输入常用邮箱地址" required>
+            <button class="cta-btn" type="submit">立即领取</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="split2Title">
+    <div class="wrap split">
+      <img src="https://picsum.photos/seed/zc-split2/820/560" alt="综合产品配置界面特写，模块开关、额度设置与数据导出选项依次排布" width="820" height="560" loading="lazy">
+      <div>
+        <h2 id="split2Title">综合产品的配置细节决定长期体验</h2>
+        <p>评价一款综合产品，不能只看功能列表。额度刷新周期、导出格式、权限颗粒度与通知频率，才是使用半年后真正影响体验的部分。平台在每个详情页都把这些细节单独列出。</p>
+        <p>以免费综合产品为例，我们要求厂商明确三件事：额度多久刷新一次、超额后是降速还是停用、历史数据能否完整导出。三项都答得清楚的综合产品，才会被标记为“免费版可用”。</p>
+        <p>如果你的团队已有既定工具栈，也可以把当前清单发给我们，我们会给出替换与并存两种建议，并说明各自在多长时间内能收回切换成本。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <h2 id="newsTitle">综合产品行业资讯与动态</h2>
+      <p class="sub">记录近半年综合产品领域的产品迭代、价格调整与功能开放动态，便于跟踪选型环境变化。</p>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>多款办公综合产品放开免费协作席位</h3>
+          <p>本月起，多款协同类综合产品把免费合作席位从 3 人调整到 5 人，同时保留完整历史记录导出，小团队的试用门槛进一步降低。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>数据分析综合产品加强导入校验</h3>
+          <p>针对导入表格常见的字段错位问题，分析类综合产品普遍增加了列类型预检与异常行提示，错误定位从整表级别细化到单元格级别。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-16">2026 年 9 月 16 日</time>
+          <h3>内容生产综合产品上线版本对比</h3>
+          <p>创作类综合产品新增多版本并排校对，改动位置以颜色标出，长文修订的核对时间明显缩短，适合对措辞敏感的对外文案。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-29">2026 年 7 月 29 日</time>
+          <h3>硬件综合产品开放本地模式</h3>
+          <p>部分环境监测类硬件综合产品支持脱机记录与延后同步，网络不稳定场所也能连续采集，同步后自动补齐时间轴。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 id="faqTitle">关于综合产品的常见问题</h2>
+      <p class="sub">点击问题展开答案，我们会持续补充来自用户的实际疑问。</p>
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">免费综合产品版本和付费版差异在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>主要差异在额度与协作范围，而不是功能被关闭。免费综合产品版本通常限定席位数量、每月使用次数与历史数据保留期限，核心编辑、导出与权限设置均可使用。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">综合产品数据迁出是否方便？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>平台要求每款综合产品至少提供两种通用导出格式，并附带字段说明。迁移时可按模板映射到新工具，历史附件也会一并打包，不会只导出表格而不含文件。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">综合产品评分是怎么来的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>评分由实测记录、长期使用反馈与支持响应速度三项加权构成，每季度更新一次，权重与计算方式在详情页底部公开可查。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">小团队只有五六个人，值得上综合产品吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>如果团队每周有固定的记录、审批或统计动作，建议先用免费综合产品版本跑通一条链路，通常一到两周就能判断是否值得继续投入。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">平台会推荐特定厂商吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="ans"><p>排序只看匹配度与实测表现，不设付费置顶。同一需求下我们通常给出两到三个候选，并说明各自更适合的使用场景与代价。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff">综合<span>产品</span></a>
+        <p style="font-size:.9rem;max-width:24em;margin-top:.6rem">聚合多品类综合产品与免费综合产品方案，为个人与团队提供可验证的选型参考。</p>
+      </div>
+      <div>
+        <h4>综合产品导航</h4>
+        <ul>
+          <li><a href="#library">综合产品库</a></li>
+          <li><a href="#value">平台核心价值</a></li>
+          <li><a href="#free">免费综合产品方案</a></li>
+          <li><a href="#news">行业资讯动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#free">领取体验包</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@zonghechanpin.example</li>
+          <li>服务时间：工作日 9:00–21:00</li>
+          <li>内容更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 综合产品平台 版权所有</span>
+      <span>关键词：综合产品 · 免费综合产品 · 综合产品免费</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag'));
+  var hint = document.getElementById('filterHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var tagsAttr = card.getAttribute('data-tags') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = activeTag === 'all' || tagsAttr.indexOf(activeTag) > -1;
+      var matchQ = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1 || tagsAttr.toLowerCase().indexOf(q) > -1;
+      var ok = matchTag && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.style.display = shown ? 'none' : 'block';
+    hint.textContent = '当前显示 ' + shown + ' 款综合产品，其中多款提供免费综合产品版本。';
+  }
+  input.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(email)){
+      formMsg.style.color = '#c0392b';
+      formMsg.textContent = '请输入有效的邮箱地址后再提交。';
+      return;
+    }
+    formMsg.style.color = '#2f8f5b';
+    formMsg.textContent = '已收到，免费综合产品体验清单将发送至 ' + email + '。';
+    subForm.reset();
+    toast('领取成功，请查收邮箱');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  function markActive(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
